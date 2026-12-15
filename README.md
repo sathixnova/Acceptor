@@ -5,6 +5,11 @@ Acceptor (`com.example.acceptor`) is a premium auto-accept and ride management a
 > **⚠️ Security Note**: No Firebase credentials (`google-services.json`), signing keystores (`*.jks`), or local properties are included in this repository. You must supply your own configuration files as detailed in the setup instructions below.
 
 ---
+## Screenshots
+
+| Login Screen | Dashboard (Guest Trial) | Ride Controls | Plans & License |
+| :---: | :---: | :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/4fffaec5-1929-42f9-b6c1-9eb076fc023a" width="180" /> | <img src="https://github.com/user-attachments/assets/b7edfbbe-5f19-448e-875d-ce89562ba7a8" width="180" /> | <img src="https://github.com/user-attachments/assets/8bdb5b9e-2339-49f1-92b2-a7d23135c85a" width="180" /> | <img src="https://github.com/user-attachments/assets/3806b6a9-c4b8-4dfe-a6b3-bf75a0681862" width="180" /> |
 
 ## Project Setup & Configuration
 
