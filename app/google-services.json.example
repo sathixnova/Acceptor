@@ -1,0 +1,35 @@
+{
+  "project_info": {
+    "project_number": "YOUR_PROJECT_NUMBER",
+    "firebase_url": "https://YOUR_PROJECT_ID.firebaseio.com",
+    "project_id": "YOUR_PROJECT_ID",
+    "storage_bucket": "YOUR_PROJECT_ID.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:YOUR_APP_ID:android:YOUR_HASH",
+        "android_client_info": {
+          "package_name": "com.example.acceptor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "YOUR_FIREBASE_API_KEY"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": "1"
+        },
+        "appaccesscheck_service": {
+          "status": "1"
+        },
+        "env_id": "1",
+        "api_key": "1"
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

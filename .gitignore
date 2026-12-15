@@ -1,0 +1,23 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+*.jks
+*.keystore
+keystore.properties
+app/google-services.json
+app/build/
+build/
+
+# Debug dump files and logs
+d[0-9]*.xml
+d*_pretty.xml
+dump_*.xml
+reject_*.xml
+reject_log.txt

@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ACCEPTOR</string>
+    <string name="accessibility_desc">Reads Rapido ride orders to auto-accept rides in your chosen fare range.</string>
+</resources>
